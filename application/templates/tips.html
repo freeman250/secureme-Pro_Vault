@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Security Tips{% endblock %}
+
+{% block content %}
+<h1>Security Tips</h1>
+<ul>
+    {% for tip in tips %}
+    <li>{{ tip }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}

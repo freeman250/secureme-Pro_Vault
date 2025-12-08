@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Checklist{% endblock %}
+
+{% block content %}
+<h1>Security Checklist</h1>
+<ul>
+    {% for item in checklist %}
+    <li><input type="checkbox"> {{ item }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}
