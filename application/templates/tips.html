@@ -1,11 +1,15 @@
 {% extends "base.html" %}
-{% block title %}Security Tips{% endblock %}
+
+{% block title %}Security Tips • SecureMe Mini{% endblock %}
 
 {% block content %}
-<h1>Security Tips</h1>
-<ul>
-    {% for tip in tips %}
-    <li>{{ tip }}</li>
-    {% endfor %}
+<h2>Security Tips</h2>
+<p class="lead">Small habits that reduce risk dramatically.</p>
+
+<ul class="list">
+  {% for tip in tips %}
+    <li>🔒 <span>{{ tip }}</span></li>
+  {% endfor %}
 </ul>
 {% endblock %}
+

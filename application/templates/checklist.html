@@ -1,11 +1,18 @@
 {% extends "base.html" %}
-{% block title %}Checklist{% endblock %}
+
+{% block title %}Checklist • SecureMe Mini{% endblock %}
 
 {% block content %}
-<h1>Security Checklist</h1>
-<ul>
-    {% for item in checklist %}
-    <li><input type="checkbox"> {{ item }}</li>
-    {% endfor %}
+<h2>Checklist</h2>
+<p class="lead">Tick what you already do. Aim for consistency, not perfection.</p>
+
+<ul class="list">
+  {% for item in checklist %}
+    <li>
+      <input class="checkbox" type="checkbox">
+      <span>{{ item }}</span>
+    </li>
+  {% endfor %}
 </ul>
 {% endblock %}
+
