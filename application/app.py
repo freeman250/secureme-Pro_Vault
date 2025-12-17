@@ -1,10 +1,20 @@
 from flask import Flask, render_template
+import os
 
 app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return render_template("index.html")
+    bucket = os.environ.get("S3_BUCKET", "")
+    key = os.environ.get("S3_BANNER_KEY", "banner.png")
+    region = os.environ.get("AWS_REGION", "us-east-1")
+
+    banner_url = ""
+    if bucket:
+        banner_url = f"https://{bucket}.s3.{region}.amazonaws.com/{key}"
+
+    return render_template("index.html", banner_url=banner_url)
+
 
 @app.route("/tips")
 def tips():
