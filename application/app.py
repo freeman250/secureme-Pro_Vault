@@ -15,7 +15,7 @@ app = Flask(__name__)
 # -----------------------------
 # Configuration (Docker-friendly)
 # -----------------------------
-AWS_REGION = os.getenv("AWS_REGION", "eu-central-1")
+AWS_REGION = os.getenv("AWS_REGION", "us-east-1")
 AWS_DEFAULT_REGION = os.getenv("AWS_DEFAULT_REGION", AWS_REGION)
 
 # S3 bucket is in us-east-1 (per your tests); keep it configurable
