@@ -2,11 +2,12 @@ FROM python:3.12-slim
 
 WORKDIR /app
 
-# Copy only application code into container
-COPY application/ /app/
-
 # Install dependencies
-RUN pip install --no-cache-dir flask gunicorn
+COPY application/requirements.txt /app/requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy the Flask app (templates/, static/, app.py)
+COPY application/ /app/
 
 EXPOSE 5000
 

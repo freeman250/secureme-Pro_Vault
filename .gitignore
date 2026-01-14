@@ -1,0 +1,12 @@
+
+# local env / python
+venv/
+__pycache__/
+*.pyc
+
+# secrets
+.env
+
+# mac/windows noise
+.DS_Store
+Thumbs.db

@@ -1,0 +1,30 @@
+cat > .dockerignore <<'EOF'
+# Ignore VCS
+.git
+.gitignore
+
+# Python junk
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pytest_cache/
+
+# Virtual envs
+venv/
+.venv/
+
+# Secrets / local env
+.env
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Large / irrelevant dirs (if you have them)
+Database/
+EOF
+
+
+
